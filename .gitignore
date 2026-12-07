@@ -1,0 +1,19 @@
+# Xcode & SwiftPM
+.DS_Store
+.build/
+.swiftpm/
+DerivedData/
+xcuserdata/
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# CocoaPods / Carthage / Secrets
+Pods/
+Carthage/
+*.p12
+*.mobileprovision
